@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">No, I'm not a Human</string>
+    <string name="launcher_title">NO, I'M NOT A HUMAN</string>
+    <string name="launcher_subtitle_lazy">JIT no dispositivo (Cranelift ARM64) · Edição independente v%1$s</string>
+    <string name="launcher_subtitle_aot">Recompilação estática (AOT) para Android · v%1$s</string>
+
+    <string name="btn_play">Jogar</string>
+    <string name="btn_pick_folder">Selecionar pasta</string>
+    <string name="btn_pick_pack">Selecionar pacote de dados (ZIP)</string>
+
+    <string name="opt_full_res">Usar resolução máxima da tela (imagem mais nítida; padrão: até %1$d px de largura)</string>
+    <string name="launcher_help">É necessária uma cópia legítima da versão para PC de “No, I'm not a Human”, com NoImNotAHuman.exe, UnityPlayer.dll, GameAssembly.dll, baselib.dll e a pasta NoImNotAHuman_Data (cerca de 1,2 GB). Selecione a pasta do jogo em “Selecionar pasta”, copie os arquivos por USB para
+%1$s
+ou coloque um pacote ZIP em
+%2$s
+(ele será extraído automaticamente na próxima abertura). Você também pode escolher o ZIP em “Selecionar pacote de dados”.
+
+Jogos salvos e configurações: %3$s</string>
+
+    <string name="source_imported">importado</string>
+    <string name="source_hub">do Plum Hub</string>
+    <string name="status_found">Dados do jogo encontrados (%1$s).</string>
+    <string name="status_found_jit_cached">Dados do jogo encontrados (%1$s) · Cache JIT: %2$.1f MB.</string>
+    <string name="status_found_jit_cold">Dados do jogo encontrados (%1$s) · O cache JIT será criado na primeira execução.</string>
+    <string name="status_missing">Nenhum dado do jogo encontrado. Importe os arquivos para continuar.</string>
+    <string name="status_ready_suffix">%1$s Pronto para jogar.</string>
+
+    <string name="progress_speed">" (%1$.0f MB/s)"</string>
+    <string name="status_unpacking">Extraindo pacote: %1$s … %2$.2f / %3$.2f GB%4$s</string>
+    <string name="status_copying">Copiando %1$s … %2$.2f / %3$.2f GB%4$s</string>
+
+    <string name="err_pack_unreadable">Não foi possível ler o pacote de dados.</string>
+    <string name="err_pack_unreadable_detail">Não foi possível ler o pacote de dados: %1$s</string>
+    <string name="err_missing_exe_dir">O arquivo NoImNotAHuman.exe não foi encontrado nesta pasta. Selecione a pasta da instalação do jogo para PC.</string>
+    <string name="err_no_space">Espaço livre insuficiente: são necessários %1$.1f GB, mas há %2$.1f GB disponíveis.</string>
+    <string name="err_import_cancelled">Importação cancelada.</string>
+    <string name="err_wrong_version">%1$s pertence a uma versão diferente do jogo (SHA-256 %2$s…).</string>
+    <string name="msg_import_done">Importação concluída: %1$d arquivos, %2$.2f GB.</string>
+    <string name="err_import_failed">Falha na importação: %1$s</string>
+
+    <string name="err_unpack_failed">Falha ao extrair o pacote: %1$s</string>
+    <string name="err_pack_missing_exe">O pacote de dados não contém NoImNotAHuman.exe.</string>
+    <string name="err_no_space_unpack">Espaço livre insuficiente para extração: são necessários %1$.1f GB, mas há %2$.1f GB disponíveis.</string>
+    <string name="err_unpack_cancelled">Extração cancelada.</string>
+    <string name="err_pack_incomplete">O pacote de dados está incompleto.</string>
+    <string name="msg_unpack_done">Pacote extraído: %1$.2f GB.</string>
+
+    <string name="err_zip_eof">fim inesperado do arquivo ZIP</string>
+    <string name="err_zip_too_small">arquivo pequeno demais para ser um ZIP</string>
+    <string name="err_zip_no_cd">diretório central do ZIP não encontrado</string>
+    <string name="err_zip64_header">cabeçalho ZIP64 inválido</string>
+    <string name="err_zip_cd_too_large">diretório ZIP grande demais: %1$d</string>
+    <string name="err_zip_bad_entry">entrada ZIP corrompida no deslocamento %1$d</string>
+    <string name="err_zip_bad_local_header">cabeçalho local ZIP corrompido para %1$s</string>
+    <string name="err_zip_unsupported_method">método de compactação ZIP não compatível (%1$d) para %2$s</string>
+    <string name="err_cancelled_short">cancelado</string>
+    <string name="err_cannot_write">não foi possível gravar: %1$s</string>
+
+    <string name="vk_section_title">Driver gráfico Vulkan</string>
+    <string name="vk_mode_auto">Automático (recomendado)</string>
+    <string name="vk_mode_turnip">Turnip integrado (somente GPUs compatíveis)</string>
+    <string name="vk_mode_system">Driver do sistema</string>
+    <string name="vk_mode_custom">Personalizado (%1$s)</string>
+    <string name="vk_btn_import">Importar driver (.zip / .so)</string>
+    <string name="vk_btn_remove">Remover driver</string>
+    <string name="vk_status_imported">Driver Vulkan personalizado importado: %1$s</string>
+    <string name="vk_status_removed">Driver personalizado removido. Modo automático restaurado.</string>
+    <string name="vk_err_invalid_driver">Driver Vulkan inválido. Selecione um ZIP do Adrenotools (meta.json + .so) ou uma biblioteca .so.</string>
+    <string name="vk_err_import_failed">Falha ao importar o driver: %1$s</string>
+    <string name="btn_copy_log">Copiar relatório</string>
+    <string name="msg_log_copied">Relatório de diagnóstico copiado para a área de transferência.</string>
+</resources>
